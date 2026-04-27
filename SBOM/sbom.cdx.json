@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.icecast.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "libshout",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libshout"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3ee96bd5bb65b50c652c2007cad316ffe6862188bb55dee31e5f4cd5dbf0798c"
+        }
+      ],
+      "purl": "pkg:rpm/libshout@2.4.6-1",
+      "type": "library",
+      "version": "2.4.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "39cbd4f0efdfddc9755d88217e47f8f2d7108fa767f9d58a2ba26a16d8f7c910"
+        }
+      ],
+      "name": "libshout-2.4.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.us.xiph.org/releases/libshout/libshout-2.4.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libshout-2.4.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fff3b60595032e263cb6cadf714cdacac4ae9442832e37b21fc180867cd883cc"
+        }
+      ],
+      "name": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Allow-disabling-ckport-database-installation.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "69b8a2c2c2aeef84a29257132511a744f8f38c76d04ea0cb08aeab5f99576a08"
+        }
+      ],
+      "name": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.icecast.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "libshout",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libshout"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3ee96bd5bb65b50c652c2007cad316ffe6862188bb55dee31e5f4cd5dbf0798c"
+        }
+      ],
+      "purl": "pkg:rpm/libshout@2.4.6-1",
+      "type": "library",
+      "version": "2.4.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

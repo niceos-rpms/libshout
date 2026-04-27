@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "libshout-2.4.6.tar.gz",
+      "gost12": "67f021779a3db59cbfde76385abd9a257b65dab9ca9978d049d93e4d039130f2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libshout-2.4.6.tar.gz",
+      "remote_url": "https://downloads.us.xiph.org/releases/libshout/libshout-2.4.6.tar.gz",
+      "sha256": "39cbd4f0efdfddc9755d88217e47f8f2d7108fa767f9d58a2ba26a16d8f7c910",
+      "size": 571153,
+      "token": "https://downloads.us.xiph.org/releases/libshout/libshout-2.4.6.tar.gz",
+      "wanted": "libshout-2.4.6.tar.gz"
+    },
+    {
+      "dst_name": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+      "gost12": "9dcbe56c7179cc6482abb5bb8678f03bca92aa9d7c5e84102778cbce227a7a24",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+      "sha256": "fff3b60595032e263cb6cadf714cdacac4ae9442832e37b21fc180867cd883cc",
+      "size": 1477,
+      "token": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+      "wanted": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch"
+    },
+    {
+      "dst_name": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+      "gost12": "117cd89acf6b14a33819910491f1c159cebfbab9b472860dff4d074db6a45b92",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+      "sha256": "69b8a2c2c2aeef84a29257132511a744f8f38c76d04ea0cb08aeab5f99576a08",
+      "size": 1920,
+      "token": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+      "wanted": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libshout",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.4.6-1",
+    "name": "libshout",
+    "release": "1",
+    "version": "2.4.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libshout.spec",
+    "gost12": "68eefb637ce7b2a298dc19a1c799fbef3274802bd9b0fe283ed6e552f782faef",
+    "preprocessed_sha256": "c70cf1e4081b01fae1d852a0ea3b4d3142f0318a80400393475a7172f3f72c1e",
+    "sha256": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c"
+  }
+}

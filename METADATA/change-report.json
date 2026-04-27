@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libshout",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.4.6-1",
+        "old": "2.4.6-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libshout",
+        "old": "libshout"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.4.6",
+        "old": "2.4.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+        "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+        "libshout-2.4.6.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c",
+      "exists_in_core": true,
+      "new_sha256": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c",
+      "old_lock_sha256": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c"
+    },
+    "spec_file": "libshout.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libshout",
+  "run_id": "20260427T175349Z"
+}

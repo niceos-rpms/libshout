@@ -1,0 +1,133 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libshout:libshout:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make",
+      "pkgconfig",
+      "pkgconfig(openssl)",
+      "pkgconfig(speex)",
+      "pkgconfig(theora)",
+      "pkgconfig(vorbis)",
+      "sed"
+    ],
+    "Requires": [
+      "libshout(x86-64) = 2.4.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libshout@2.4.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3ee96bd5bb65b50c652c2007cad316ffe6862188bb55dee31e5f4cd5dbf0798c",
+  "metadata_format": 2,
+  "package_dir": "libshout",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libshout.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libshout-2.4.6.tar.gz",
+        "gost12": "67f021779a3db59cbfde76385abd9a257b65dab9ca9978d049d93e4d039130f2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libshout-2.4.6.tar.gz",
+        "remote_url": "https://downloads.us.xiph.org/releases/libshout/libshout-2.4.6.tar.gz",
+        "sha256": "39cbd4f0efdfddc9755d88217e47f8f2d7108fa767f9d58a2ba26a16d8f7c910",
+        "size": 571153,
+        "token": "https://downloads.us.xiph.org/releases/libshout/libshout-2.4.6.tar.gz",
+        "wanted": "libshout-2.4.6.tar.gz"
+      },
+      {
+        "dst_name": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+        "gost12": "9dcbe56c7179cc6482abb5bb8678f03bca92aa9d7c5e84102778cbce227a7a24",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+        "sha256": "fff3b60595032e263cb6cadf714cdacac4ae9442832e37b21fc180867cd883cc",
+        "size": 1477,
+        "token": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Allow-disabling-ckport-database-installation.patch",
+        "wanted": "libshout-2.4.3-Allow-disabling-ckport-database-installation.patch"
+      },
+      {
+        "dst_name": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+        "gost12": "117cd89acf6b14a33819910491f1c159cebfbab9b472860dff4d074db6a45b92",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+        "sha256": "69b8a2c2c2aeef84a29257132511a744f8f38c76d04ea0cb08aeab5f99576a08",
+        "size": 1920,
+        "token": "https://src.fedoraproject.org/rpms/libshout/raw/rawhide/f/libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch",
+        "wanted": "libshout-2.4.3-Default-OpenSSL-cipher-list-is-PROFILE-SYSTEM.patch"
+      }
+    ],
+    "patches_total": 2,
+    "sources_total": 1,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.4.6-1",
+    "gost12": "68eefb637ce7b2a298dc19a1c799fbef3274802bd9b0fe283ed6e552f782faef",
+    "license": "LGPL-2.0-or-later",
+    "name_tag": "libshout",
+    "preprocessed_sha256": "c70cf1e4081b01fae1d852a0ea3b4d3142f0318a80400393475a7172f3f72c1e",
+    "release": "1",
+    "sha256": "9a5786b3f6d6c111f029e3917bed3db586b95e9da6dfc3ac8456da00b15c985c",
+    "summary": "Icecast source streaming library",
+    "url": "https://www.icecast.org/",
+    "version": "2.4.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.us.xiph.org",
+      "src.fedoraproject.org",
+      "www.icecast.org"
+    ]
+  }
+}
